@@ -1,0 +1,20 @@
+[tool.poetry]
+name = "contentbase-rec-sys"
+version = "0.1.0"
+description = ""
+authors = ["FaRaMaRz <mfaramarz1991@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.13"
+notebook = "^7.5.0"
+numpy = "^2.3.5"
+scipy = "^1.16.3"
+scikit-learn = "^1.7.2"
+tqdm = "^4.67.1"
+pandas = "^2.3.3"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
